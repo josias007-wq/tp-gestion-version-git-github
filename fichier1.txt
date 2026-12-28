@@ -1,2 +1,3 @@
 TP Gestion de version avec Git et Github - Josias Julio GBLONDOUNME
 Nouvelle fonctionnalite ajoutee sur ma-branche
+Correction verifiee : fichier2.js utilise console.log
